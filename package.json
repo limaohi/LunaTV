@@ -23,6 +23,9 @@
     "@dnd-kit/modifiers": "^9.0.0",
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
     "@tanstack/react-virtual": "^3.13.19",
     "@types/crypto-js": "^4.2.2",
     "@upstash/redis": "^1.25.0",
@@ -30,12 +33,14 @@
     "bs58": "^6.0.0",
     "clsx": "^2.0.0",
     "crypto-js": "^4.2.0",
+    "effect": "4.1.4",
     "he": "^1.2.0",
     "hls.js": "^1.6.10",
     "lucide-react": "^0.438.0",
     "next": "^14.2.35",
     "next-pwa": "^5.6.0",
     "next-themes": "^0.4.6",
+    "pg": "^8.22.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "redis": "^4.6.7",
@@ -51,6 +56,7 @@
     "@types/bs58": "^5.0.0",
     "@types/he": "^1.2.3",
     "@types/node": "24.0.3",
+    "@types/pg": "^8.20.0",
     "@types/react": "^18.3.18",
     "@types/react-dom": "^19.1.6",
     "@types/testing-library__jest-dom": "^5.14.9",
@@ -69,6 +75,7 @@
     "postcss": "^8.5.1",
     "prettier": "^2.8.8",
     "prettier-plugin-tailwindcss": "^0.5.0",
+    "prisma": "8.0.0-rc.35",
     "tailwindcss": "^3.4.17",
     "typescript": "^4.9.5",
     "webpack-obfuscator": "^3.5.1"
@@ -82,5 +89,13 @@
       "prettier -w"
     ]
   },
-  "packageManager": "pnpm@10.14.0"
+  "packageManager": "pnpm@10.14.0",
+  "pnpm": {
+    "overrides": {
+      "@effect/platform-bun": "4.1.4",
+      "@effect/platform-node": "4.1.4",
+      "@effect/platform-node-shared": "4.1.4",
+      "effect": "4.1.4"
+    }
+  }
 }
